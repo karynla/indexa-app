@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "doctor@indexa.com",
+      "password": "senha123",
+      "nome": "Dr. Roberto Almeida",
+      "crm": "123456",
+      "especialidade": "Medicina Geral"
+    }
+  ],
+  "patients": [
+    {
+      "id": 1,
+      "nome": "Maria Silva Santos",
+      "idade": 45,
+      "genero": "Feminino",
+      "telefone": "(11) 98765-4321",
+      "ultimaVisita": "14/11/2024",
+      "anoInicio": 1998,
+      "totalProntuarios": 1,
+      "ultimoAtendimento": 14
+    },
+    {
+      "id": 2,
+      "nome": "João Pedro Oliveira",
+      "idade": 32,
+      "genero": "Masculino",
+      "telefone": "(11) 98765-1234",
+      "ultimaVisita": "17/11/2024",
+      "anoInicio": 2015,
+      "totalProntuarios": 3
+    },
+    {
+      "id": 3,
+      "nome": "Ana Carolina Costa",
+      "idade": 28,
+      "genero": "Feminino",
+      "telefone": "(11) 97654-3210",
+      "ultimaVisita": "09/11/2024",
+      "anoInicio": 2018,
+      "totalProntuarios": 8
+    },
+    {
+      "id": 4,
+      "nome": "Carlos Eduardo Souza",
+      "idade": 56,
+      "genero": "Masculino",
+      "telefone": "(11) 96543-2109",
+      "ultimaVisita": "20/11/2024",
+      "anoInicio": 2010,
+      "totalProntuarios": 2
+    }
+  ],
+  "records": [
+    {
+      "id": 1,
+      "pacienteId": 1,
+      "data": "14/11/2024",
+      "medico": "Dr. Roberto Almeida",
+      "subjetivo": "Paciente relata dor de cabeça persistente há 3 dias, principalmente no período da tarde. Nega febre, náuseas ou vômitos.",
+      "objetivo": "PA: 120/80 mmHg, FC: 72 bpm, Tax: 36.5°C. Paciente lúcida e orientada. Sem sinais de rigidez de nuca.",
+      "avaliacao": "Cefaleia tensional. Possível relação com estresse ocupacional relacionado.",
+      "plano": "Prescrever analgésico (paracetamol 500mg, 8/8h). Orientar técnicas de relaxamento e retorno em 7 dias se não houver melhora.",
+      "status": "Completo"
+    }
+  ]
+}
